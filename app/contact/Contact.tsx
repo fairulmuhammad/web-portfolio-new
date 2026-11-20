@@ -73,12 +73,12 @@ export const Contact = () => {
               <span>↗</span>
             </Link>
             <Link
-              href={site.cv}
+              href={language === "id" ? "/cv-id.html" : "/cv-en.html"}
               target="_blank"
               rel="noopener noreferrer"
               className="glow-hover text-gray-400 hover:text-accent transition-colors py-1 flex items-center gap-1"
             >
-              <span>Resume PDF</span>
+              <span>CV</span>
               <span>↗</span>
             </Link>
           </div>

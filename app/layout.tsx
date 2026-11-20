@@ -21,20 +21,22 @@ const mono = JetBrains_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "fairulmuhammad | Software Engineer",
+    default: "fairulmuhammad | Fullstack Developer",
     template: "%s | Fairul",
   },
   description:
-    "Software engineer exploring web development, infrastructure, and everything in between. Based in Yogyakarta, Indonesia.",
+    "Fullstack developer building end-to-end web applications with Laravel, React/Next.js, TypeScript, Docker, and CI/CD. Based in Yogyakarta, Indonesia.",
   keywords: [
-    "software engineer",
+    "fullstack developer",
+    "full stack developer",
     "laravel",
-    "php",
-    "devops",
-    "infrastructure",
-    "typescript",
     "react",
+    "next.js",
+    "typescript",
+    "php",
+    "node.js",
     "docker",
+    "devops",
     "fairul",
   ],
   authors: [{ name: "Fairul" }],
@@ -48,24 +50,24 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://fairulmuhammad.vercel.app",
-    siteName: "Fairul | Software Engineer",
-    title: "Fairul | Software Engineer",
+    siteName: "Fairul | Fullstack Developer",
+    title: "Fairul | Fullstack Developer",
     description:
-      "Software engineer exploring web development, infrastructure, and everything in between.",
+      "Fullstack developer building end-to-end web applications with Laravel, React/Next.js, and TypeScript.",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Fairul Portfolio",
+        alt: "Fairul — Fullstack Developer",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Fairul | Software Engineer",
+    title: "Fairul | Fullstack Developer",
     description:
-      "Software engineer exploring web development, infrastructure, and everything in between.",
+      "Fullstack developer building end-to-end web applications with Laravel, React/Next.js, and TypeScript.",
   },
   metadataBase: new URL("https://fairulmuhammad.vercel.app"),
 };

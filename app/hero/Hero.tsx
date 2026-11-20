@@ -69,6 +69,15 @@ const Hero = () => {
         </motion.h1>
 
         <motion.p
+          className="mt-3 sm:mt-4 font-mono text-sm sm:text-base md:text-lg text-accent tracking-wide"
+          initial={{ opacity: 0 }}
+          animate={inView ? { opacity: 1 } : {}}
+          transition={{ duration: 0.5, delay: 0.2 }}
+        >
+          {site.title}
+        </motion.p>
+
+        <motion.p
           className="mt-4 sm:mt-6 text-base sm:text-lg md:text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed px-2"
           initial={{ opacity: 0 }}
           animate={inView ? { opacity: 1 } : {}}
@@ -76,6 +85,18 @@ const Hero = () => {
         >
           {site.tagline[language]}
         </motion.p>
+
+        <motion.div
+          className="mt-5 flex justify-center"
+          initial={{ opacity: 0 }}
+          animate={inView ? { opacity: 1 } : {}}
+          transition={{ duration: 0.5, delay: 0.3 }}
+        >
+          <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-accent/30 bg-accent/5 text-[11px] sm:text-xs font-mono text-gray-300">
+            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+            {uiTranslations.hero.availability[language]}
+          </span>
+        </motion.div>
 
         {/* Action Buttons with mobile friendly layout */}
         <motion.div

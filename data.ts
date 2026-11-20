@@ -9,14 +9,14 @@ export interface BilingualText {
 export const site = {
   name: "fairulmuhammad",
   fullName: "Muhammad Fairul Imron Jalayasi",
-  title: "Software Engineer",
+  title: "Fullstack Developer",
   tagline: {
-    en: "Curious about how things work. Deliberate about how they're built.",
-    id: "Penasaran bagaimana sesuatu bekerja. Terukur dalam bagaimana membangunnya.",
+    en: "I build web products end to end — from the database to the interface people use.",
+    id: "Saya membangun produk web secara end-to-end — dari basis data hingga antarmuka yang dipakai pengguna.",
   },
   description: {
-    en: "Software engineer exploring web development, infrastructure, and everything in between.",
-    id: "Software engineer yang mendalami pengembangan web, infrastruktur sistem, dan segala hal di antaranya.",
+    en: "Fullstack developer building end-to-end web applications: database schema, backend logic, editorial interfaces, and deployment. I work mainly with Laravel, React/Next.js, TypeScript, Docker, and CI/CD.",
+    id: "Fullstack developer yang membangun aplikasi web end-to-end: skema basis data, logika backend, antarmuka editorial, dan deployment. Fokus pada Laravel, React/Next.js, TypeScript, Docker, dan CI/CD.",
   },
   aboutPhilosophy: {
     en: "I'm comfortable not knowing something yet — the important part is that I want to understand it.",
@@ -26,7 +26,7 @@ export const site = {
   email: "muhammadfairul13@gmail.com",
   github: "https://github.com/fairulmuhammad",
   linkedin: "https://www.linkedin.com/in/muhammad-fairul-b5aa37312/",
-  cv: "/cv-muhammad-fairul.pdf",
+  cv: "/cv-en.html",
   social: {
     github: "https://github.com/fairulmuhammad",
     linkedin: "https://www.linkedin.com/in/muhammad-fairul-b5aa37312/",
@@ -87,6 +87,10 @@ export const uiTranslations = {
   hero: {
     aboutCta: { en: "About", id: "Tentang Saya" },
     projectsCta: { en: "Projects", id: "Lihat Proyek" },
+    availability: {
+      en: "Open to fullstack opportunities",
+      id: "Terbuka untuk peluang fullstack",
+    },
   },
   about: {
     heading: { en: "About", id: "Tentang Saya" },
@@ -140,27 +144,29 @@ export const uiTranslations = {
 export const projects: Project[] = [
   {
     id: "kabar-jogja",
-    title: "Kabar Jogja — News Portal CMS",
+    title: "Kabar Jogja — Fullstack News CMS",
     description: {
-      en: "A full-stack news portal with a role-based editorial workflow for RBTV Jogja.",
-      id: "Portal berita full-stack dengan alur kerja editorial berbasis peran untuk RBTV Jogja.",
+      en: "A fullstack news CMS for RBTV Jogja: Laravel backend, role-based editorial dashboard, and a public news portal.",
+      id: "CMS berita fullstack untuk RBTV Jogja: backend Laravel, dashboard editorial berbasis peran, dan portal berita publik.",
     },
     problem: {
       en: "RBTV Jogja needed a modern news CMS with a structured editorial pipeline: writers draft, supervisors review, redaktur approves or archives.",
       id: "RBTV Jogja membutuhkan CMS berita modern dengan alur editorial terstruktur: jurnalis menulis draf, supervisor meninjau, redaktur menyetujui atau mengarsipkan.",
     },
     solution: {
-      en: "Built a Laravel 12 application with a Filament admin panel. Implemented a 9-state editorial workflow as a state machine with policy-gated transitions. Each role controls only the transitions appropriate to their position — writers draft and revise, editors review and approve, redaktur performs final review and publish/archive decisions.",
-      id: "Membangun aplikasi Laravel 12 dengan panel admin Filament. Mengimplementasikan 9-state editorial workflow sebagai state machine dengan transisi terproteksi policy. Tiap peran mengontrol transisi sesuai otoritasnya — penulis membuat draf, editor meninjau, dan redaktur mengambil keputusan publikasi.",
+      en: "Built a Laravel 12 application with a Filament admin panel (Livewire + Tailwind) for the editorial dashboard, content forms, and workflow controls. Implemented a 9-state editorial workflow as a state machine with policy-gated transitions. Each role controls only the transitions appropriate to their position — writers draft and revise, editors review and approve, redaktur performs final review and publish/archive decisions.",
+      id: "Membangun aplikasi Laravel 12 dengan panel admin Filament (Livewire + Tailwind) untuk dashboard editorial, formulir konten, dan kontrol alur kerja. Mengimplementasikan 9-state editorial workflow sebagai state machine dengan transisi terproteksi policy. Tiap peran mengontrol transisi sesuai otoritasnya — penulis membuat draf, editor meninjau, dan redaktur mengambil keputusan publikasi.",
     },
     result: {
-      en: "A working demo environment with RBAC, audit trail, multi-language support (EN/ID), 2FA, ad tracking, and performance indexing. Containerized with Docker Compose (dev + Octane/FrankenPHP production variant).",
-      id: "Lingkungan demo fungsional dengan RBAC, jejak audit, dukungan multi-bahasa (EN/ID), 2FA, pelacakan iklan, dan pengindeksan performa. Dikonainerisasi dengan Docker Compose (varian dev + Octane/FrankenPHP).",
+      en: "A working CMS with a public news portal, a role-aware editorial dashboard, RBAC, audit trail, multi-language support (EN/ID), 2FA, ad tracking, and performance indexing. Containerized with Docker Compose (dev + Octane/FrankenPHP production variant).",
+      id: "CMS fungsional dengan portal berita publik, dashboard editorial berbasis peran, RBAC, jejak audit, dukungan multi-bahasa (EN/ID), 2FA, pelacakan iklan, dan pengindeksan performa. Dikonainerisasi dengan Docker Compose (varian dev + Octane/FrankenPHP).",
     },
     category: "application",
     technologies: [
       "Laravel 12",
       "Filament 4.8",
+      "Livewire",
+      "Blade",
       "PHP 8.2",
       "MySQL 8",
       "Redis 7",
@@ -324,15 +330,18 @@ export const experiences: Experience[] = [
     endDate: "2026-06",
     location: "Yogyakarta, Indonesia",
     description: {
-      en: "Designed and implemented a full-stack news portal CMS with a role-based editorial workflow. Handled backend engineering, database design, testing, Docker containerization, and CI/CD. Used AI as a development partner throughout — designed, directed, implemented, tested, debugged, and iterated.",
-      id: "Merancang dan mengimplementasikan CMS portal berita full-stack dengan alur kerja editorial berbasis peran. Menangani rekayasa backend, perancangan basis data, pengujian, kontainerisasi Docker, dan CI/CD.",
+      en: "Built Kabar Jogja, a fullstack news CMS for RBTV Jogja — owning the work end to end: database schema, Laravel backend, Filament (Livewire + Tailwind) editorial UI, automated tests, Docker containerization, and CI/CD. Shipped a role-based editorial workflow, bilingual interface, 2FA, and ad analytics.",
+      id: "Membangun Kabar Jogja, CMS berita fullstack untuk RBTV Jogja — menangani pekerjaan secara end-to-end: skema basis data, backend Laravel, UI editorial Filament (Livewire + Tailwind), pengujian otomatis, kontainerisasi Docker, dan CI/CD. Menghadirkan alur editorial berbasis peran, antarmuka dwibahasa, 2FA, dan analitik iklan.",
     },
     technologies: [
       "Laravel 12",
       "Filament",
+      "Livewire",
+      "Blade",
       "PHP 8.2",
       "MySQL",
       "Redis",
+      "Tailwind CSS",
       "Docker",
       "GitHub Actions",
     ],
@@ -359,8 +368,8 @@ export const certifications: Certification[] = [
   {
     id: "git-fundamental",
     title: "Git Fundamental",
-    issuer: "Dicoding / Git Course",
-    date: "2025",
+    issuer: "GitMastery",
+    date: "2026",
     description: {
       en: "Fundamental Git version control concepts, branching, merging, and collaboration workflows.",
       id: "Konsep dasar Git version control, branching, merging, dan alur kerja kolaborasi.",
@@ -370,8 +379,8 @@ export const certifications: Certification[] = [
   {
     id: "git-mastery-pro",
     title: "Git Mastery Pro",
-    issuer: "Git Mastery Course",
-    date: "2025",
+    issuer: "GitMastery",
+    date: "2026",
     description: {
       en: "Advanced Git techniques, rebase, cherry-pick, stash, and professional workflows.",
       id: "Teknik Git tingkat lanjut, rebase, cherry-pick, stash, dan alur kerja profesional.",
@@ -381,8 +390,8 @@ export const certifications: Certification[] = [
   {
     id: "advance-git-workflow",
     title: "Advance Git Workflow",
-    issuer: "Git Advanced Course",
-    date: "2025",
+    issuer: "GitMastery",
+    date: "2026",
     description: {
       en: "Advanced Git workflows for team collaboration, pull requests, and release management.",
       id: "Alur kerja Git tingkat lanjut untuk kolaborasi tim, pull request, dan manajemen rilis.",
@@ -393,35 +402,40 @@ export const certifications: Certification[] = [
 
 export const skillGroups: SkillGroup[] = [
   {
-    category: { en: "Languages", id: "Bahasa Pemrograman" },
-    items: ["PHP", "Python", "JavaScript", "TypeScript", "SQL", "Bash"],
+    category: { en: "Frontend", id: "Frontend" },
+    items: ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS", "Blade"],
   },
   {
     category: { en: "Backend", id: "Backend" },
-    items: ["Laravel", "Express", "Filament"],
+    items: ["Laravel", "PHP", "Filament", "Livewire", "Node.js (Express)", "REST API"],
   },
   {
     category: { en: "Databases", id: "Basis Data" },
-    items: ["MySQL", "SQLite", "Redis", "Firestore"],
+    items: ["MySQL", "Redis", "SQLite", "Firestore"],
   },
   {
-    category: { en: "Infrastructure", id: "Infrastruktur" },
-    items: ["Docker", "Docker Compose", "Kubernetes", "systemd", "Tailscale"],
+    category: { en: "Testing & Quality", id: "Pengujian & Kualitas" },
+    items: ["Pest", "PHPUnit"],
   },
   {
-    category: { en: "CI/CD & DevOps", id: "CI/CD & DevOps" },
+    category: { en: "DevOps & Infrastructure", id: "DevOps & Infrastruktur" },
     items: [
+      "Docker",
+      "Docker Compose",
+      "Kubernetes",
       "GitHub Actions",
       "Jenkins",
       "Terraform",
-      "Prometheus",
-      "Grafana",
-      "Loki",
-      "Trivy",
+      "FrankenPHP",
+      "Laravel Octane",
     ],
   },
   {
-    category: { en: "Frontend", id: "Frontend" },
-    items: ["React", "Next.js", "Tailwind CSS", "Vanilla JS"],
+    category: { en: "Monitoring & Security", id: "Monitoring & Keamanan" },
+    items: ["Prometheus", "Grafana", "Loki", "Trivy", "SonarQube"],
+  },
+  {
+    category: { en: "Scripting & Systems", id: "Scripting & Sistem" },
+    items: ["Python", "Bash", "SQL", "Linux", "systemd", "Tailscale"],
   },
 ];
